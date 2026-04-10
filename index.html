@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="18-maktab - zamonaviy texnologiyalar va tajribali ustozlar maskani. O'quvchi portali, elektron kutubxona va AI yordamchi.">
+    <meta name="keywords" content="18-maktab, maktab sayti, elektron kutubxona, onlayn testlar, maktab AI">
+    <meta name="author" content="18-Maktab">
+    
+    <!-- Google Analytics -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XXXXXXXXXX');
+    </script>
+    <title>18-Maktab | Kelajak Bilim Maskani</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body class="light-theme">
+    <!-- Fon animatsiyasi -->
+    <div class="bg-animate"></div>
+    
+    <!-- To'lqinlanuvchi Bayroq -->
+    <div class="flag-wrapper">
+        <div class="flag-wave">
+            <div class="crescent-stars"></div>
+        </div>
+    </div>
+
+    <!-- Navigatsiya -->
+    <nav class="glass-nav">
+        <div class="logo">18-<span>MAKTAB</span></div>
+        <ul class="nav-links" id="nav-menu">
+            <li><a href="#home">Asosiy</a></li>
+            <li><a href="#stats">Statistika</a></li>
+            <li><a href="#teachers">O'qituvchilar</a></li>
+            <li><a href="#news">Yangiliklar</a></li>
+            <li><a href="#ai-section">AI Yordamchi</a></li>
+            <li><a href="portal.html" class="portal-link">O'quvchi Portali</a></li>
+            <li><a href="#contact">Aloqa</a></li>
+        </ul>
+        <div class="nav-extras">
+            <div class="theme-toggle" id="theme-btn">
+                <i class="fas fa-moon"></i>
+            </div>
+            <div class="hamburger" id="hamburger"><i class="fas fa-bars"></i></div>
+        </div>
+    </nav>
+
+    <!-- Hero Bo'limi -->
+    <section id="home" class="hero">
+        <div class="hero-content" data-reveal>
+            <h1>Bilim - Kuchning <span>Manbai</span></h1>
+            <p>18-maktabda biz kelajak yetakchilarini tarbiyalaymiz. Zamonaviy texnologiyalar va tajribali ustozlar maskani.</p>
+            <div class="hero-btns">
+                <button class="btn-primary">Batafsil</button>
+                <button class="btn-secondary">Virtual Tur</button>
+                <button class="btn-portal" onclick="location.href='portal.html'">Portalga Kirish</button>
+            </div>
+        </div>
+        <div class="hero-image" data-reveal="right">
+            <img src="https://images.unsplash.com/photo-1546410531-bb4caa6b424d?auto=format&fit=crop&w=800&q=80" alt="Maktab">
+        </div>
+    </section>
+
+    <!-- Statistika -->
+    <section id="stats" class="stats">
+        <div class="stat-card" data-reveal>
+            <h2 class="counter" data-target="1200">0</h2>
+            <p>O'quvchilar</p>
+        </div>
+        <div class="stat-card" data-reveal>
+            <h2 class="counter" data-target="85">0</h2>
+            <p>O'qituvchilar</p>
+        </div>
+        <div class="stat-card" data-reveal>
+            <h2 class="counter" data-target="30">0</h2>
+            <p>Sinfxonalar</p>
+        </div>
+        <div class="stat-card" data-reveal>
+            <h2 class="counter" data-target="15">0</h2>
+            <p>Yutuqlar</p>
+        </div>
+    </section>
+
+    <!-- Yangiliklar -->
+    <section id="news" class="grid-section">
+        <h2 class="section-title" data-reveal>So'nggi <span>Yangiliklar</span></h2>
+        <div class="grid-container">
+            <div class="news-card" data-reveal>
+                <div class="news-img" style="background-image: url('https://images.unsplash.com/photo-1577896851231-70ef14697593?w=500')"></div>
+                <div class="news-content">
+                    <h3>Yil o'qituvchisi tanlovi</h3>
+                    <p>Maktabimiz o'qituvchisi viloyat bosqichida g'olib bo'ldi.</p>
+                    <span class="date">12.05.2024</span>
+                </div>
+            </div>
+            <div class="news-card" data-reveal>
+                <div class="news-img" style="background-image: url('https://images.unsplash.com/photo-1509062522246-3755977927d7?w=500')"></div>
+                <div class="news-content">
+                    <h3>Yangi kutubxona ochildi</h3>
+                    <p>Maktabimizda 5000 dan ortiq kitobga ega zamonaviy kutubxona ishga tushdi.</p>
+                    <span class="date">10.05.2024</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- AI Bo'limi -->
+    <section id="ai-section" class="ai-container">
+        <div class="ai-box" data-reveal>
+            <div class="ai-header">
+                <i class="fas fa-robot"></i>
+                <h3>Maktab AI Yordamchisi</h3>
+            </div>
+            <div class="ai-chat-body" id="chat-body">
+                <div class="message ai-msg">Salom! Men haqiqiy sun'iy intellektman. 18-maktab haqida yoki darslaringiz bo'yicha savol bering!</div>
+            </div>
+            <div class="ai-input">
+                <input type="text" id="user-input" placeholder="Savolingizni yozing...">
+                <div id="ai-loader" class="loader" style="display:none;"></div>
+                <button id="send-btn"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dars Jadvali (Kalendar) -->
+    <section id="schedule" class="grid-section">
+        <h2 class="section-title" data-reveal>Dars <span>Jadvali</span></h2>
+        <div class="calendar-wrapper" data-reveal>
+            <div class="calendar-container">
+                <div class="calendar-header">
+                    <button id="prev-month" class="cal-btn"><i class="fas fa-chevron-left"></i></button>
+                    <h3 id="month-year"></h3>
+                    <button id="next-month" class="cal-btn"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                <div class="calendar-days">
+                    <div>Du</div><div>Se</div><div>Ch</div><div>Pa</div><div>Ju</div><div>Sh</div><div>Ya</div>
+                </div>
+                <div id="calendar-body" class="calendar-grid"></div>
+            </div>
+            <div id="day-schedule" class="schedule-details">
+                <h3><i class="fas fa-clock"></i> Kunlik tartib</h3>
+                <ul id="schedule-list">
+                    <li class="empty-state">Kunga bosing...</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Galereya Section -->
+    <section id="gallery" class="grid-section">
+        <h2 class="section-title" data-reveal>Maktab <span>Hayoti</span></h2>
+        <div class="grid-container gallery">
+            <div class="card" data-reveal><img src="https://images.unsplash.com/photo-1523050853064-dbad350e707a?w=400" style="width:100%; border-radius:10px;"></div>
+            <div class="card" data-reveal><img src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400" style="width:100%; border-radius:10px;"></div>
+            <div class="card" data-reveal><img src="https://images.unsplash.com/photo-1529390079861-591de354faf5?w=400" style="width:100%; border-radius:10px;"></div>
+        </div>
+    </section>
+
+    <!-- Kurslar/Yutuqlar -->
+    <section class="stats" style="background: var(--card-bg); color: var(--text-color);">
+        <div class="stat-card" data-reveal><i class="fas fa-trophy fa-2x"></i><h3>Olimpiada G'oliblari</h3><p>25 ta oltin medal</p></div>
+        <div class="stat-card" data-reveal><i class="fas fa-graduation-cap fa-2x"></i><h3>Oliy o'quv yurtiga</h3><p>95% kirish ko'rsatkichi</p></div>
+    </section>
+
+    <!-- O'qituvchilar -->
+    <section id="teachers" class="grid-section">
+        <h2 class="section-title">Bizning <span>Ustozlar</span></h2>
+        <div class="grid-container">
+            <div class="card" data-reveal>
+                <img src="https://i.pravatar.cc/150?u=1" alt="Teacher">
+                <h3>Anvarov D.</h3>
+                <p>Matematika fani nomzodi</p>
+            </div>
+            <div class="card" data-reveal>
+                <img src="https://i.pravatar.cc/150?u=2" alt="Teacher">
+                <h3>Karimova S.</h3>
+                <p>Ingliz tili fani o'qituvchisi</p>
+            </div>
+            <div class="card" data-reveal>
+                <img src="https://i.pravatar.cc/150?u=3" alt="Teacher">
+                <h3>Sultonov R.</h3>
+                <p>Informatika va IT mutaxassisi</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Aloqa -->
+    <section id="contact" class="contact-section">
+        <div class="contact-container" data-reveal>
+            <h2>Biz bilan <span>Bog'laning</span></h2>
+            <form id="contact-form">
+                <input type="text" placeholder="Ismingiz" required>
+                <input type="email" placeholder="Emailingiz" required>
+                <textarea placeholder="Xabaringiz..."></textarea>
+                <button type="submit" class="btn-primary">Yuborish</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">18-Maktab</div>
+            <div class="socials">
+                <a href="https://t.me/your_school" target="_blank"><i class="fab fa-telegram"></i></a>
+                <a href="https://instagram.com/your_school" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://facebook.com/your_school" target="_blank"><i class="fab fa-facebook"></i></a>
+                <a href="tel:+998901234567"><i class="fas fa-phone"></i></a>
+            </div>
+        </div>
+        <p>&copy; 2024 Barcha huquqlar himoyalangan.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

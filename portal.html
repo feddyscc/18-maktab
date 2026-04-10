@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>18-Maktab | O'quvchi Portali</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        .portal-hero {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 150px 10% 100px;
+            text-align: center;
+            color: white;
+        }
+        .portal-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            padding: 50px 10%;
+        }
+        .portal-card {
+            background: var(--card-bg);
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            border: 1px solid rgba(255,255,255,0.1);
+            transition: 0.3s;
+        }
+        .portal-card:hover { transform: translateY(-10px); background: var(--primary-color); color: white; }
+        .portal-card i { font-size: 3rem; margin-bottom: 20px; }
+    </style>
+</head>
+<body class="light-theme">
+    <nav class="glass-nav">
+        <div class="logo">18-<span>PORTAL</span></div>
+        <ul class="nav-links">
+            <li><a href="index.html">Asosiy saytga qaytish</a></li>
+        </ul>
+        <div class="nav-extras">
+            <div class="theme-toggle" id="theme-btn"><i class="fas fa-moon"></i></div>
+        </div>
+    </nav>
+
+    <section class="portal-hero">
+        <h1>O'quvchilar va Ota-onalar Portali</h1>
+        <p>Barcha raqamli xizmatlar bir joyda</p>
+    </section>
+
+    <div class="portal-grid">
+        <div class="portal-card">
+            <i class="fas fa-book-reader"></i>
+            <h3>Elektron Kutubxona</h3>
+            <p>Barcha darsliklarning PDF variantlari va badiiy adabiyotlar.</p>
+            <button class="btn-primary" onclick="window.location.href='library.html'">Ochish</button>
+        </div>
+        <div class="portal-card">
+            <i class="fas fa-laptop-code"></i>
+            <h3>Onlayn Testlar</h3>
+            <p>Bilimingizni sinab ko'rish uchun interaktiv testlar bazasi.</p>
+            <button class="btn-primary" onclick="window.location.href='tests.html'">Boshlash</button>
+        </div>
+        <div class="portal-card">
+            <i class="fas fa-user-circle"></i>
+            <h3>Shaxsiy Kabinet</h3>
+            <p>O'zlashtirish ko'rsatkichlari va reytinglarni kuzatib boring.</p>
+            <button class="btn-primary" onclick="window.location.href='cabinet.html'">Kirish</button>
+        </div>
+    </div>
+
+    <footer style="text-align: center; padding: 50px;">
+        <button class="btn-secondary" onclick="location.href='index.html'">
+            <i class="fas fa-arrow-left"></i> Asosiy Sahifaga Qaytish
+        </button>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
